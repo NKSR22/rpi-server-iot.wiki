@@ -1,0 +1,139 @@
+﻿# การดูแลและใช้งานระบบ
+
+## คาสั่งเริ่มและหยุดระบบ
+
+เริ่มระบบ
+
+```bash
+docker compose up -d
+```
+
+หยุดระบบ
+
+```bash
+docker compose down
+```
+
+เริ่มผ่าน script
+
+```bash
+./scripts/start.sh
+```
+
+หยุดผ่าน script
+
+```bash
+./scripts/stop.sh
+```
+
+## การตรวจสอบสถานะระบบปฏิบัติการ
+
+ตรวจสอบการใช้ RAM, CPU และ load
+
+```bash
+free -h
+htop
+```
+
+ตรวจสอบ disk
+
+```bash
+df -h
+```
+
+ตรวจสอบ service และ port
+
+```bash
+ss -tulpn
+lsof -i -P -n
+```
+
+## การตรวจสอบสถานะ container
+
+```bash
+docker compose ps
+docker compose logs -f
+```
+
+ดู log แยกตาม service
+
+```bash
+docker compose logs -f mosquitto
+docker compose logs -f nodered
+docker compose logs -f influxdb
+docker compose logs -f grafana
+```
+
+## การทดสอบ MQTT เบื้องต้น
+
+subscribe
+
+```bash
+mosquitto_sub -h localhost -p 1883 -t test/topic
+```
+
+publish
+
+```bash
+mosquitto_pub -h localhost -p 1883 -t test/topic -m "hello"
+```
+
+## การใช้งาน InfluxDB เบื้องต้น
+
+- URL เริ่มต้นคือ `http://IP-ADDRESS-OF-PI:8086`
+- ค่า `org`, `bucket`, `username` และ `token` ดูได้จากไฟล์ `.env`
+- ใน Grafana ให้เพิ่ม data source ประเภท `InfluxDB`
+- ใน Node-RED สามารถใช้ node ของ InfluxDB เพื่อเขียนข้อมูล sensor ลง bucket ได้
+
+## การใช้งาน Neovim ในเครื่อง server
+
+เปิดแก้ไฟล์ `.env`
+
+```bash
+nvim .env
+```
+
+เปิดแก้ compose
+
+```bash
+nvim compose.yaml
+```
+
+## การสารองข้อมูล
+
+```bash
+./scripts/backup.sh
+```
+
+## การอัปเดต image
+
+```bash
+docker compose pull
+docker compose up -d
+```
+
+## การตรวจสอบว่าเครื่องมือพร้อมใช้งาน
+
+```bash
+./scripts/verify-system-tools.sh
+```
+
+ถ้าพบ `[MISSING]` ให้ติดตั้งเครื่องมือชุดพื้นฐานใหม่อีกครั้ง
+
+## แนวทางแก้ปัญหาเบื้องต้น
+
+1. ตรวจสอบไฟล์ `.env`
+2. ตรวจสอบ port ที่ใช้งาน
+3. ตรวจสอบ log ของ service
+4. ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตตอนดึง image ครั้งแรก
+5. ตรวจสอบ RAM และพื้นที่เก็บข้อมูลเมื่อระบบเริ่มช้า
+6. ตรวจสอบว่า InfluxDB ไม่กินพื้นที่จนเต็ม disk
+
+---
+
+Copyright (c) 2026 Mr. Nakarin Sripanya  
+Department of Electrical Engineering  
+Faculty of Industry and Technology  
+Rajamangala University of Technology Isan, Sakon Nakhon Campus
+
+
