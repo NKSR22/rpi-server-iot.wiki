@@ -20,7 +20,7 @@
 9. ติดตั้ง Docker Engine และ Docker Compose plugin
 10. เริ่มระบบด้วย Docker Compose
 11. ทดสอบ Node-RED, MQTT, InfluxDB และ Grafana
-12. ตรวจสอบ log และ backup strategy
+12. ตรวจสอบ log และแนวทางสำรองข้อมูล
 
 ## ขั้นตอนที่ 1 อัปเดตระบบ
 
@@ -202,7 +202,7 @@ mosquitto_pub -h "$PI_IP" -p 1883 -t lan/test/topic -m "hello-from-lan"
 - Grafana: `http://192.168.1.50:3000`
 - InfluxDB UI: `http://192.168.1.50:8086`
 
-รายละเอียดการทดสอบแยกตาม service อยู่ใน [LAN_VALIDATION.md](LAN_VALIDATION.md)
+รายละเอียดการทดสอบแยกตาม service อยู่ใน [LAN_VALIDATION.md](LAN_VALIDATION)
 
 ## ขั้นตอนที่ 12 หยุดระบบ
 
