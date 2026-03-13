@@ -21,7 +21,7 @@
 
 ตัวช่วยในโปรเจกต์นี้
 
-- ใช้ [PRODUCTION_HARDENING.md](PRODUCTION_HARDENING) เป็นเช็กลิสต์
+- ใช้ [PRODUCTION_HARDENING.md](PRODUCTION_HARDENING.md) เป็นเช็กลิสต์
 - ใช้ `scripts/enable-mqtt-auth.sh` เพื่อเปิด MQTT authentication
 
 ## ความปลอดภัยของ Node-RED

@@ -10,17 +10,19 @@
 4. [ARCHITECTURE](ARCHITECTURE)
 5. [LAN_VALIDATION](LAN_VALIDATION)
 6. [PRODUCTION_HARDENING](PRODUCTION_HARDENING)
-7. [THEORY_IOT_SYSTEM](THEORY_IOT_SYSTEM)
-8. [THEORY_MQTT](THEORY_MQTT)
-9. [THEORY_NODE_RED](THEORY_NODE_RED)
-10. [THEORY_INFLUXDB](THEORY_INFLUXDB)
-11. [THEORY_GRAFANA](THEORY_GRAFANA)
-12. [SECURITY_AND_BEST_PRACTICES](SECURITY_AND_BEST_PRACTICES)
+7. [ESP32_EXAMPLES](ESP32_EXAMPLES)
+8. [THEORY_IOT_SYSTEM](THEORY_IOT_SYSTEM)
+9. [THEORY_MQTT](THEORY_MQTT)
+10. [THEORY_NODE_RED](THEORY_NODE_RED)
+11. [THEORY_INFLUXDB](THEORY_INFLUXDB)
+12. [THEORY_GRAFANA](THEORY_GRAFANA)
+13. [SECURITY_AND_BEST_PRACTICES](SECURITY_AND_BEST_PRACTICES)
 
 ## โครงสร้างความรู้
 
 - คู่มือการติดตั้ง: ตั้งแต่ Raspberry Pi OS จนถึง Docker Compose
 - คู่มือการปฏิบัติการ: การตรวจสอบสถานะ, backup, logs และการดูแลระบบ
+- คู่มือใช้งานจริง: hardening, backup, restore และการเตรียมระบบสำหรับ production
 - สถาปัตยกรรม: ภาพรวมการไหลของข้อมูลและหน้าที่ของแต่ละ service
 - ทฤษฎีพื้นฐาน: MQTT, Node-RED, InfluxDB, Grafana และหลักคิดของระบบ IoT
 - ความปลอดภัย: แนวทาง hardening สำหรับการใช้งานจริง
