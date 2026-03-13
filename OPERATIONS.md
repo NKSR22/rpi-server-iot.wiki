@@ -84,7 +84,7 @@ publish
 mosquitto_pub -h localhost -p 1883 -t test/topic -m "hello"
 ```
 
-ถ้าทดสอบจากคอมพิวเตอร์อีกเครื่องหนึ่งในวง LAN ให้ใช้ IP ของ Raspberry Pi แทน `localhost` และดูขั้นตอนแบบละเอียดใน [LAN_VALIDATION.md](LAN_VALIDATION.md)
+ถ้าทดสอบจากคอมพิวเตอร์อีกเครื่องหนึ่งในวง LAN ให้ใช้ IP ของ Raspberry Pi แทน `localhost` และดูขั้นตอนแบบละเอียดใน [LAN_VALIDATION.md](LAN_VALIDATION)
 
 ## การใช้งาน InfluxDB เบื้องต้น
 

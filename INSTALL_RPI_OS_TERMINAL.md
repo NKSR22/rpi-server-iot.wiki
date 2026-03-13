@@ -178,7 +178,7 @@ chmod +x scripts/verify-system-tools.sh
 
 ## ไปขั้นตอนถัดไป
 
-หลังจากนี้ให้ไปต่อที่ [DEPLOYMENT.md](DEPLOYMENT.md)
+หลังจากนี้ให้ไปต่อที่ [DEPLOYMENT.md](DEPLOYMENT)
 
 ---
 

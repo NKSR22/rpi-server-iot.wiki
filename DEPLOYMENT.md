@@ -206,7 +206,7 @@ mosquitto_pub -h "$PI_IP" -p 1883 -t lan/test/topic -m "hello-from-lan"
 
 เมื่อเข้า Grafana ครั้งแรก ควรตรวจว่ามี data source `InfluxDB` และ dashboard `IoT System Overview` อยู่แล้ว
 
-รายละเอียดการทดสอบแยกตาม service อยู่ใน [LAN_VALIDATION.md](LAN_VALIDATION.md)
+รายละเอียดการทดสอบแยกตาม service อยู่ใน [LAN_VALIDATION.md](LAN_VALIDATION)
 
 ## ขั้นตอนที่ 12 หยุดระบบ
 
