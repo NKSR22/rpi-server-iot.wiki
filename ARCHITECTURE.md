@@ -44,5 +44,3 @@ Copyright (c) 2026 Mr. Nakarin Sripanya
 Department of Electrical Engineering  
 Faculty of Industry and Technology  
 Rajamangala University of Technology Isan, Sakon Nakhon Campus
-
-
